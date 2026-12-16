@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Save Your Journey — Gizlilik Politikası / Privacy Policy</title>
+  <meta name="description" content="Save Your Journey iOS uygulaması için gizlilik politikası / Privacy Policy for Save Your Journey iOS app." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f5ef;
+      --surface: #ffffff;
+      --surface-muted: #f1ece2;
+      --text: #1b2430;
+      --text-muted: #5a6573;
+      --accent: #0f4c81;
+      --accent-soft: rgba(15, 76, 129, 0.10);
+      --border: rgba(27, 36, 48, 0.10);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11161d;
+        --surface: #19212c;
+        --surface-muted: #222c3a;
+        --text: #eef2f6;
+        --text-muted: #9aa7b8;
+        --accent: #5ba4f5;
+        --accent-soft: rgba(91, 164, 245, 0.14);
+        --border: rgba(238, 242, 246, 0.12);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      padding: 4px;
+      background: var(--surface-muted);
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.10);
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .card p + p {
+      margin-top: 10px;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <span class="brand-eyebrow">Save Your Journey</span>
+        <h1 id="page-title">Gizlilik Politikası</h1>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language selector">
+        <button id="btn-tr" class="active" type="button" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <section id="content-tr">
+      <div class="badge">Son Güncelleme: 16 Aralık 2026 • Sürüm 1.5.5</div>
+      <p class="meta">
+        Save Your Journey, seyahat anılarınızı cihazınızda düzenleyen gizlilik odaklı bir uygulamadır. Kişisel verilerinizi satmaz, reklam ağlarıyla paylaşmaz ve izleme SDK’ları kullanmaz.
+      </p>
+
+      <article class="card">
+        <h2>1. Verileriniz Cihazınızda ve Kendi Kontrolünüzde</h2>
+        <p>
+          Oluşturduğunuz geziler, ziyaret ettiğiniz mekânlar, notlar, yol arkadaşları ve ev şehri tercihiniz varsayılan olarak yalnızca cihazınızdaki yerel veritabanında (SwiftData / UserDefaults) saklanır.
+        </p>
+        <p>
+          Gezgin profili tamamen isteğe bağlıdır. Apple ile Giriş kullandığınızda yalnızca görünen adınız istenir; adınız cihazda, Apple kullanıcı kimliğiniz ise cihazınızdaki Anahtar Zinciri’nde (Keychain) tutulur. Profilinizi silmeniz gezilerinizi veya mekânlarınızı silmez.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>2. Galeri Taraması ve Otomatik Mekân Bulucu</h2>
+        <p>
+          Fotoğraf kütüphanenize izin verdiğinizde uygulama yalnızca çekim tarihi ve konum (GPS) meta verilerini cihaz içinde okuyarak gezilerinizi gruplar. Orijinal fotoğraflarınız hiçbir sunucuya yüklenmez ve kopyalanmaz; yalnızca Apple Fotoğraflar referansları tutulur.
+        </p>
+        <p>
+          Bir gezide <strong>Otomatik Mekân Bulucu</strong> özelliğini çalıştırdığınızda, seçilen fotoğraflardaki tabela ve menü yazıları cihaz içinde (Vision OCR) okunur ve yakındaki işletmeleri eşleştirmek için koordinatlar Apple Haritalar (MapKit) servisine sorgulanır. Yalnızca sizin seçip onayladığınız mekânlar kaydedilir; ham OCR metinleri kalıcı olarak saklanmaz.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>3. Konum Kullanımı</h2>
+        <p>
+          Konum erişimi arka planda asla çalıştırılmaz. Yalnızca siz talep ettiğinizde ev şehrinizi veya bulunduğunuz mekânı hızlıca işaretlemek için tek seferlik kullanılır.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>4. İsteğe Bağlı iCloud Yedekleme</h2>
+        <p>
+          Apple ile giriş yaptıktan sonra yalnızca Ayarlar ekranından siz talep ettiğinizde gezileriniz, mekânlarınız ve profil bilgileriniz kendi kişisel iCloud (CloudKit Private Database) alanınıza yedeklenir.
+        </p>
+        <p>
+          Bu yedeğe geliştirici dahil üçüncü taraflar erişemez. İstediğiniz zaman Ayarlar üzerinden yedeğinizi geri yükleyebilir veya iCloud yedeğini kalıcı olarak silebilirsiniz.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>5. Paylaşım Kartları, Rehberler ve Apple Intelligence</h2>
+        <p>
+          Seyahat Pasaportu, Gezgin Hikâyesi ve Şehir Rehberi kartları cihazınızda görsel olarak üretilir. Desteklenen cihazlarda şehir rehberi özet önerileri Apple Intelligence (FoundationModels) ile tamamen cihaz içinde oluşturulur.
+        </p>
+        <p>
+          Paylaşımlarda adınız, profil fotoğrafınız ve yol arkadaşları varsayılan olarak gizlidir; yalnızca açıkça seçtiğiniz alanlar dışa aktarılır. İsteğe bağlı web paylaşım linki özelliği aktif edildiğinde fotoğraflardaki EXIF/GPS verileri yükleme öncesi otomatik temizlenir ve linki kaldırma anahtarı yalnızca cihazınızdaki Keychain’de saklanır.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>6. Reklam, Analitik ve Takip Yoktur</h2>
+        <p>
+          Save Your Journey üçüncü parti reklam ağları, davranışsal izleme (tracking) veya analitik SDK’ları içermez.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>7. Tam Kontrol, Dışa Aktarma ve Kalıcı Silme</h2>
+        <p>
+          Ayarlar sekmesinden istediğiniz zaman tüm gezi ve mekân verilerinizi JSON formatında dışa aktarabilir, iCloud yedeğinizi kaldırabilir veya tek dokunuşla tüm yerel verilerinizi cihazınızdan kalıcı olarak silebilirsiniz.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>8. İletişim</h2>
+        <p>
+          Gizlilik politikamızla ilgili sorularınız veya talepleriniz için bizimle
+          <a href="mailto:cankayagok@gmail.com">cankayagok@gmail.com</a> adresinden iletişime geçebilirsiniz.
+        </p>
+      </article>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="content-en" class="hidden">
+      <div class="badge">Last Updated: December 16, 2026 • Version 1.5.5</div>
+      <p class="meta">
+        Save Your Journey is a privacy-first travel journal built to keep your memories on your own device. We never sell your personal data and use no advertising or tracking SDKs.
+      </p>
+
+      <article class="card">
+        <h2>1. Your Data Stays on Your Device</h2>
+        <p>
+          Trips, saved places, notes, companions, and your home city preference are stored locally on your device (SwiftData / UserDefaults).
+        </p>
+        <p>
+          Creating a traveler profile is optional. When using Sign in with Apple, only your display name is requested; your name is stored locally on your device and your Apple user identifier is stored in the device Keychain. Deleting your profile does not delete your trips or places.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>2. On-Device Gallery Scanning &amp; Automatic Place Discovery</h2>
+        <p>
+          When you grant Photo Library access, the app reads only capture dates and GPS coordinates on your device to group trips. Your original photos are never uploaded to any server; only local Apple Photos asset references are stored.
+        </p>
+        <p>
+          When you choose to run <strong>Automatic Place Discovery</strong> on a trip, storefront signs and menus in selected photos are read on-device (Vision OCR) and coordinates are queried against Apple Maps (MapKit) to suggest nearby businesses. Only places you explicitly select are saved, and raw OCR text is never stored permanently.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>3. Location Usage</h2>
+        <p>
+          Background location tracking is never used. Location permission is only requested for one-shot lookups when you explicitly choose to set your home city or mark your current place.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>4. Optional iCloud Backup</h2>
+        <p>
+          After signing in with Apple, you can optionally back up your trips, places, and profile to your personal iCloud Private Database (CloudKit) solely on your explicit action in Settings.
+        </p>
+        <p>
+          No third party, including the developer, can access your private iCloud backup. You can restore or permanently delete your iCloud backup at any time from Settings.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>5. Share Cards, City Guides &amp; Apple Intelligence</h2>
+        <p>
+          Travel Passport, Traveler Story, and City Guide cards are rendered locally on your device. On supported devices, optional city guide summary suggestions are generated on-device via Apple Intelligence (FoundationModels).
+        </p>
+        <p>
+          Your name, avatar, and travel companions are hidden by default when sharing; only the fields you choose are included. Whenever optional web share links are enabled, GPS and camera EXIF metadata are stripped prior to upload and the revocation key is kept strictly in your device Keychain.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>6. No Ads, Analytics, or Tracking</h2>
+        <p>
+          Save Your Journey contains no third-party advertising networks, behavioral tracking, or analytics SDKs.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>7. Full Control, Export &amp; Permanent Deletion</h2>
+        <p>
+          At any time in Settings, you can export all your trip and place data as JSON, delete your iCloud backup, or permanently wipe all local app data in one action.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>8. Contact</h2>
+        <p>
+          If you have any questions or requests regarding this Privacy Policy, please contact us at
+          <a href="mailto:cankayagok@gmail.com">cankayagok@gmail.com</a>.
+        </p>
+      </article>
+    </section>
+
+    <footer>
+      <span id="footer-note">Save Your Journey iOS Uygulaması • Tüm hakları saklıdır.</span>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'tr';
+      document.getElementById('content-tr').classList.toggle('hidden', isEn);
+      document.getElementById('content-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-tr').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('page-title').textContent = isEn ? 'Privacy Policy' : 'Gizlilik Politikası';
+      document.getElementById('footer-note').textContent = isEn
+        ? 'Save Your Journey iOS App • All rights reserved.'
+        : 'Save Your Journey iOS Uygulaması • Tüm hakları saklıdır.';
+    }
+
+    (function initLang() {
+      const hash = (window.location.hash || '').toLowerCase();
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('lang') || '').toLowerCase();
+      if (hash === '#en' || q === 'en') {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
