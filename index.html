@@ -179,7 +179,7 @@
 
     <!-- TURKISH -->
     <section id="content-tr">
-      <div class="badge">Son Güncelleme: 20 Aralık 2026 • Sürüm 1.5.52</div>
+      <div class="badge">Son Güncelleme: 20 Aralık 2026 • Sürüm 1.5.54</div>
       <p class="meta">
         Save Your Journey, seyahat anılarınızı cihazınızda düzenleyen gizlilik odaklı bir uygulamadır. Kişisel verilerinizi satmaz, reklam ağlarıyla paylaşmaz ve izleme SDK’ları kullanmaz.
       </p>
@@ -202,6 +202,9 @@
         <p>
           Bir gezide <strong>Otomatik Mekân Bulucu</strong> özelliğini çalıştırdığınızda, seçilen fotoğraflardaki tabela ve menü yazıları cihaz içinde (Vision OCR) okunur ve yakındaki işletmeleri eşleştirmek için koordinatlar Apple Haritalar (MapKit) servisine sorgulanır. Yalnızca sizin seçip onayladığınız mekânlar kaydedilir; ham OCR metinleri kalıcı olarak saklanmaz.
         </p>
+        <p>
+          Bir mekân seçtiğinizde isteğe bağlı önizleme görseli yalnızca güvenli <strong>HTTPS</strong> bağlantısı üzerinden işletmenin resmî web sitesinden (OpenGraph etiketi) veya Wikipedia API’sinden aranabilir; görsel bulunamadığında cihaz içinde Apple Haritalar (MKMapSnapshotter) görüntüsü kullanılır.
+        </p>
       </article>
 
       <article class="card">
@@ -212,12 +215,12 @@
       </article>
 
       <article class="card">
-        <h2>4. İsteğe Bağlı iCloud Yedekleme</h2>
+        <h2>4. İsteğe Bağlı iCloud Eşitleme ve Yedekleme</h2>
         <p>
-          Apple ile giriş yaptıktan sonra yalnızca Ayarlar ekranından siz talep ettiğinizde gezileriniz, mekânlarınız ve profil bilgileriniz kendi kişisel iCloud (CloudKit Private Database) alanınıza yedeklenir.
+          Ayarlar’dan otomatik iCloud eşitlemesini etkinleştirdiğinizde gezileriniz ve mekânlarınız kendi kişisel iCloud (CloudKit Private Database) alanınızla cihazlarınız arasında (arka plan bildirimleri dahil) eşitlenebilir.
         </p>
         <p>
-          Bu yedeğe geliştirici dahil üçüncü taraflar erişemez. İstediğiniz zaman Ayarlar üzerinden yedeğinizi geri yükleyebilir veya iCloud yedeğini kalıcı olarak silebilirsiniz.
+          Ayrıca Apple ile giriş yaptıktan sonra yalnızca Ayarlar ekranından siz talep ettiğinizde gezileriniz, mekânlarınız ve profil bilgileriniz manuel olarak iCloud’a yedeklenebilir. Bu verilere geliştirici dahil üçüncü taraflar erişemez; istediğiniz zaman geri yükleyebilir veya iCloud’dan kalıcı olarak silebilirsiniz.
         </p>
       </article>
 
@@ -256,7 +259,7 @@
 
     <!-- ENGLISH -->
     <section id="content-en" class="hidden">
-      <div class="badge">Last Updated: December 20, 2026 • Version 1.5.52</div>
+      <div class="badge">Last Updated: December 20, 2026 • Version 1.5.54</div>
       <p class="meta">
         Save Your Journey is a privacy-first travel journal built to keep your memories on your own device. We never sell your personal data and use no advertising or tracking SDKs.
       </p>
@@ -279,6 +282,9 @@
         <p>
           When you choose to run <strong>Automatic Place Discovery</strong> on a trip, storefront signs and menus in selected photos are read on-device (Vision OCR) and coordinates are queried against Apple Maps (MapKit) to suggest nearby businesses. Only places you explicitly select are saved, and raw OCR text is never stored permanently.
         </p>
+        <p>
+          When you select a place, an optional preview thumbnail may be fetched over <strong>HTTPS</strong> only from the place’s official website (OpenGraph metadata) or the Wikipedia API; if unavailable, a local Apple Maps snapshot (MKMapSnapshotter) is generated on-device.
+        </p>
       </article>
 
       <article class="card">
@@ -289,12 +295,12 @@
       </article>
 
       <article class="card">
-        <h2>4. Optional iCloud Backup</h2>
+        <h2>4. Optional iCloud Sync &amp; Backup</h2>
         <p>
-          After signing in with Apple, you can optionally back up your trips, places, and profile to your personal iCloud Private Database (CloudKit) solely on your explicit action in Settings.
+          When you enable automatic iCloud sync in Settings, your trips and places can sync across your devices via your personal iCloud Private Database (CloudKit), including silent background notifications.
         </p>
         <p>
-          No third party, including the developer, can access your private iCloud backup. You can restore or permanently delete your iCloud backup at any time from Settings.
+          Additionally, after signing in with Apple, you can manually back up your trips, places, and profile to your personal iCloud Private Database solely on your explicit action in Settings. No third party, including the developer, can access your private iCloud data. You can restore or permanently delete your iCloud backup at any time from Settings.
         </p>
       </article>
 
