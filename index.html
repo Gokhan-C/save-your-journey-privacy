@@ -179,7 +179,7 @@
 
     <!-- TURKISH -->
     <section id="content-tr">
-      <div class="badge">Son Güncelleme: 31 Aralık 2026 • Sürüm 1.5.64</div>
+      <div class="badge">Son Güncelleme: 1 Ocak 2027 • Sürüm 1.5.65</div>
       <p class="meta">
         Save Your Journey, seyahat anılarınızı cihazınızda düzenleyen gizlilik odaklı bir uygulamadır. Kişisel verilerinizi satmaz, reklam ağlarıyla paylaşmaz ve izleme SDK’ları kullanmaz.
       </p>
@@ -190,14 +190,14 @@
           Oluşturduğunuz geziler, ziyaret ettiğiniz mekânlar, notlar, yol arkadaşları ve ev şehri tercihiniz varsayılan olarak yalnızca cihazınızdaki yerel veritabanında (SwiftData / UserDefaults) saklanır.
         </p>
         <p>
-          Gezgin profili tamamen isteğe bağlıdır. Apple ile Giriş kullandığınızda yalnızca görünen adınız istenir; adınız cihazda, Apple kullanıcı kimliğiniz ise cihazınızdaki Anahtar Zinciri’nde (Keychain) tutulur. Profilinizi silmeniz gezilerinizi veya mekânlarınızı silmez.
+          Profil isteğe bağlıdır. Apple ile girişte yalnızca adınız istenir. Apple kullanıcı kimliği bu cihazın Anahtar Zinciri’nde saklanır. Profilinizi silmek gezilerinizi veya manuel yedeğinizi silmez.
         </p>
       </article>
 
       <article class="card">
         <h2>2. Galeri Taraması ve Otomatik Mekân Bulucu</h2>
         <p>
-          Fotoğraf kütüphanenize izin verdiğinizde uygulama yalnızca çekim tarihi ve konum (GPS) meta verilerini cihaz içinde okuyarak gezilerinizi gruplar. Orijinal fotoğraflarınız hiçbir sunucuya yüklenmez ve kopyalanmaz; yalnızca Apple Fotoğraflar referansları tutulur.
+          Fotoğraf izni verdiğinizde uygulama, çekim tarihlerini ve konumları cihazınızda inceleyerek gezi önerileri oluşturur. Orijinal fotoğraflarınızı yüklemez.
         </p>
         <p>
           Bir gezide <strong>Otomatik Mekân Bulucu</strong> özelliğini çalıştırdığınızda, seçilen fotoğraflardaki tabela ve menü yazıları cihaz içinde (Vision OCR) okunur ve yakındaki işletmeleri eşleştirmek için koordinatlar Apple Haritalar (MapKit) servisine sorgulanır. Yalnızca sizin seçip onayladığınız mekânlar kaydedilir; ham OCR metinleri kalıcı olarak saklanmaz.
@@ -206,7 +206,7 @@
           <strong>Canlı Gezi ve Gün Sonu Hatırlatmaları:</strong> Yeni bir seyahat başlattığınızda Dynamic Island / Canlı Etkinlikler yalnızca cihazınızda çalışır. İzin verirseniz gün sonunda (21:00) oluşturulan yerel bildirimler hiçbir sunucu kullanmadan cihaz içinde planlanır ve o gün çektiğiniz konumlu fotoğraflardan önerilen mekânları Evet/Hayır ile onaylamanızı sağlar.
         </p>
         <p>
-          Bir mekân seçtiğinizde isteğe bağlı önizleme görseli yalnızca güvenli <strong>HTTPS</strong> bağlantısı üzerinden işletmenin resmî web sitesinden (OpenGraph etiketi) veya Wikipedia API’sinden aranabilir. Bu özelliği istediğiniz zaman <strong>Ayarlar → Veri ve Gizlilik → Web Önizleme Görselleri</strong> anahtarından kapatabilirsiniz; kapalıysa veya görsel bulunamadığında yalnızca cihaz içi Apple Haritalar (MKMapSnapshotter) görüntüsü kullanılır.
+          Web önizlemeleri varsayılan olarak kapalıdır. Açarsanız seçilen işletmenin sitesi ve görsel sunucuları IP adresinizi görebilir. Mekân adı ve şehir Wikipedia’ya gönderilebilir. Ayarlar → Veri ve Gizlilik bölümünden kapatabilirsiniz.
         </p>
       </article>
 
@@ -220,10 +220,10 @@
       <article class="card">
         <h2>4. İsteğe Bağlı iCloud Eşitleme ve Yedekleme</h2>
         <p>
-          Ayarlar’dan otomatik iCloud eşitlemesini etkinleştirdiğinizde gezileriniz ve mekânlarınız kendi kişisel iCloud (CloudKit Private Database) alanınızla cihazlarınız arasında (arka plan bildirimleri dahil) eşitlenebilir.
+          İsteğe bağlı otomatik eşitleme ve manuel yedekleme özel iCloud alanınızı kullanır. Fotoğraf bağlantıları için varsa Apple Fotoğraflar bulut kimliği kullanılır. Bağlantı çözülemezse korunur. Manuel yedek profilinizi de içerebilir ve Apple ile giriş gerektirir.
         </p>
         <p>
-          Ayrıca Apple ile giriş yaptıktan sonra yalnızca Ayarlar ekranından siz talep ettiğinizde gezileriniz, mekânlarınız ve profil bilgileriniz manuel olarak iCloud’a yedeklenebilir. Bu verilere geliştirici dahil üçüncü taraflar erişemez; istediğiniz zaman geri yükleyebilir veya iCloud’dan kalıcı olarak silebilirsiniz.
+          Otomatik eşitleme için Apple ile giriş gerekmez. Manuel yedeği yalnızca siz başlatırsınız. Yedek, gezi ve mekân kayıtlarını, profilinizi ve fotoğraf bağlantılarını içerir. Profili silmek bu yedeği kaldırmaz.
         </p>
       </article>
 
@@ -233,21 +233,21 @@
           Seyahat Pasaportu ve Gezgin Hikâyesi kartları cihazınızda görsel olarak üretilir. Desteklenen cihazlarda hikâye metni önerileri ve tabela yazım doğrulaması Apple Intelligence (FoundationModels) ile tamamen cihaz içinde oluşturulur.
         </p>
         <p>
-          Paylaşımlarda adınız, profil fotoğrafınız ve yol arkadaşları varsayılan olarak gizlidir; tüm paylaşımlar yalnızca sizin seçtiğiniz uygulama üzerinden cihaz dışına aktarılır.
+          Gezi ve mekân metin özetlerinde notlar, fiyatlar ve kesin konum varsayılan olarak kapalıdır. Açarsanız harita bağlantıları koordinatları içerir. Kopyalama işlemi metni sistem panosuna aktarır. Paylaşmadan önce önizlemeyi kontrol edebilirsiniz.
         </p>
       </article>
 
       <article class="card">
         <h2>6. Reklam, Analitik ve Takip Yoktur</h2>
         <p>
-          Save Your Journey üçüncü parti reklam ağları, davranışsal izleme (tracking) veya analitik SDK’ları içermez.
+          Spotlight cihazda gezi ve mekân başlıklarını, şehir, ülke ve kategoriyi aramanıza yardımcı olur. Notlar, adres alanı ve yol arkadaşı listesi dizine eklenmez. Widget, uygulama grubundan dil ve seyahat özetini okur. Reklam ve izleme SDK’sı kullanılmaz.
         </p>
       </article>
 
       <article class="card">
         <h2>7. Tam Kontrol ve Kalıcı Silme</h2>
         <p>
-          Ayarlar sekmesinden istediğiniz zaman iCloud yedeğinizi kaldırabilir veya tek dokunuşla tüm yerel verilerinizi cihazınızdan kalıcı olarak silebilirsiniz.
+          Yerel silme bir sonraki tam açılışta yalnızca bu cihazdaki verileri ve kurtarma kopyalarını kaldırır. Eşitlenen kayıtları silmek ayrı onay gerektirir ve diğer cihazları etkiler. Manuel iCloud yedeğini Ayarlar’dan ayrıca silebilirsiniz.
         </p>
       </article>
 
@@ -262,7 +262,7 @@
 
     <!-- ENGLISH -->
     <section id="content-en" class="hidden">
-      <div class="badge">Last Updated: December 31, 2026 • Version 1.5.64</div>
+      <div class="badge">Last Updated: January 1, 2027 • Version 1.5.65</div>
       <p class="meta">
         Save Your Journey is a privacy-first travel journal built to keep your memories on your own device. We never sell your personal data and use no advertising or tracking SDKs.
       </p>
@@ -273,14 +273,14 @@
           Trips, saved places, notes, companions, and your home city preference are stored locally on your device (SwiftData / UserDefaults).
         </p>
         <p>
-          Creating a traveler profile is optional. When using Sign in with Apple, only your display name is requested; your name is stored locally on your device and your Apple user identifier is stored in the device Keychain. Deleting your profile does not delete your trips or places.
+          Your profile is optional. Sign in with Apple requests only your name. The Apple user ID is stored in this device’s Keychain. Removing your profile does not remove trips or your manual backup.
         </p>
       </article>
 
       <article class="card">
         <h2>2. On-Device Gallery Scanning &amp; Automatic Place Discovery</h2>
         <p>
-          When you grant Photo Library access, the app reads only capture dates and GPS coordinates on your device to group trips. Your original photos are never uploaded to any server; only local Apple Photos asset references are stored.
+          With Photos permission, the app uses capture dates and locations on your device to suggest trips. It does not upload your original photos.
         </p>
         <p>
           When you choose to run <strong>Automatic Place Discovery</strong> on a trip, storefront signs and menus in selected photos are read on-device (Vision OCR) and coordinates are queried against Apple Maps (MapKit) to suggest nearby businesses. Only places you explicitly select are saved, and raw OCR text is never stored permanently.
@@ -289,7 +289,7 @@
           <strong>Live Trips &amp; End-of-Day Reminders:</strong> Starting a new trip enables Dynamic Island / Live Activities strictly on your device. If you grant notification permission, optional end-of-day check-in reminders (9:00 PM local time) are scheduled locally with no server involved, letting you confirm detected venues from that day’s geotagged photos with Yes/No.
         </p>
         <p>
-          When you select a place, an optional preview thumbnail may be fetched over <strong>HTTPS</strong> only from the place’s official website (OpenGraph metadata) or the Wikipedia API. You can disable this anytime under <strong>Settings → Data &amp; Privacy → Web Preview Images</strong>; when disabled or unavailable, only a local Apple Maps snapshot (MKMapSnapshotter) generated on-device is used.
+          Web previews are off by default. If enabled, the selected business website and image hosts can see your IP address. The place name and city may be sent to Wikipedia. Disable previews in Settings → Data and Privacy.
         </p>
       </article>
 
@@ -303,10 +303,10 @@
       <article class="card">
         <h2>4. Optional iCloud Sync &amp; Backup</h2>
         <p>
-          When you enable automatic iCloud sync in Settings, your trips and places can sync across your devices via your personal iCloud Private Database (CloudKit), including silent background notifications.
+          Optional sync and manual backups use your private iCloud storage. Photo links use Apple Photos cloud identifiers when available. Unresolved links are retained. Manual backups can include your profile and require Sign in with Apple.
         </p>
         <p>
-          Additionally, after signing in with Apple, you can manually back up your trips, places, and profile to your personal iCloud Private Database solely on your explicit action in Settings. No third party, including the developer, can access your private iCloud data. You can restore or permanently delete your iCloud backup at any time from Settings.
+          Automatic sync does not require Sign in with Apple. Only you initiate manual backups. The backup includes trips, places, your profile and photo links. Removing your profile does not delete this backup.
         </p>
       </article>
 
@@ -316,21 +316,21 @@
           Travel Passport and Traveler Story cards are rendered locally on your device. On supported devices, optional story copy suggestions and sign spelling checks are generated on-device via Apple Intelligence (FoundationModels).
         </p>
         <p>
-          Your name, avatar, and travel companions are hidden by default when sharing; all shares are exported solely through the app you choose.
+          Trip and place text summaries exclude notes, prices and precise location by default. If you opt in, map links contain coordinates. Copying sends the text to the system clipboard. You can review the preview before sharing.
         </p>
       </article>
 
       <article class="card">
         <h2>6. No Ads, Analytics, or Tracking</h2>
         <p>
-          Save Your Journey contains no third-party advertising networks, behavioral tracking, or analytics SDKs.
+          Spotlight lets you search titles, cities, countries and categories on device. Notes, address fields and companion lists are excluded from the index. The widget reads the language and travel summary from the shared app group. No advertising or tracking SDKs are used.
         </p>
       </article>
 
       <article class="card">
         <h2>7. Full Control &amp; Permanent Deletion</h2>
         <p>
-          At any time in Settings, you can delete your iCloud backup or permanently wipe all local app data in one action.
+          Local removal erases only this device’s data and recovery copies at the next full launch. Deleting synced records requires separate confirmation and affects other devices. You can delete the manual iCloud backup separately in Settings.
         </p>
       </article>
 
